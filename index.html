@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPIT-405 Lab 6 - Like / Dislike</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="card">
+        <h1>Do you like this lab?</h1>
+        <img src="https://cpit405.gitlab.io/images/KAU_logo.png" alt="KAU logo" class="hero">
+
+        <div class="votes">
+            <button id="like-btn" class="vote-btn like">👍 Like <span id="like-count">0</span></button>
+            <button id="dislike-btn" class="vote-btn dislike">👎 Dislike <span id="dislike-count">0</span></button>
+        </div>
+        <p id="message" class="message"></p>
+
+        <form id="comment-form" class="comment-form">
+            <input type="text" id="comment-input" placeholder="Leave a comment..." maxlength="200">
+            <button type="submit" id="comment-btn">Submit</button>
+        </form>
+
+        <section>
+            <h2>Comments</h2>
+            <ul id="comments-list"></ul>
+        </section>
+
+        <button id="reset-btn" class="reset-btn">Reset</button>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
